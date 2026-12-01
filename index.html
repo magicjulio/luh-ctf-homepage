@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUH CTF</title>
+  <meta name="description" content="LUH CTF – das CTF-Team der Leibniz Universität Hannover. Wir treffen uns alle zwei Wochen dienstags und spielen gemeinsam Capture the Flag.">
+  <meta name="theme-color" content="#f3f1eb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101214" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Schön, dass du in den Quelltext schaust. Genau so fängt es an.
+  LUHCTF{v13w_s0urc3_1s_4_v4l1d_str4t3gy}
+  Und jetzt komm ins Discord: https://discord.gg/mhQSajSawK
+-->
+
+<header class="top">
+  <div class="wrap top__inner">
+    <a class="top__name" href="#">luh&#8209;ctf</a>
+    <nav class="top__nav" aria-label="Hauptnavigation">
+      <a href="#ctf">ctf?</a>
+      <a href="#treffen">treffen</a>
+      <a href="#kontakt">kontakt</a>
+      <a href="https://discord.gg/mhQSajSawK" rel="noopener">discord&nbsp;&#8599;</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" aria-labelledby="title">
+<pre class="banner" aria-hidden="true"> _    _   _ _   _    ____ _____ _____
+| |  | | | | | | |  / ___|_   _|  ___|
+| |  | | | | |_| | | |     | | | |_
+| |__| |_| |  _  | | |___  | | |  _|
+|_____\___/|_| |_|  \____| |_| |_|</pre>
+    <h1 id="title" class="visually-hidden">LUH CTF</h1>
+
+    <p class="hero__lead">
+      Wir sind das offizielle CTF-Team der Leibniz Universität Hannover.
+      Alle zwei Wochen treffen wir uns dienstags und spielen gemeinsam CTFs.
+      Irgendwann wollen wir auch eigene veranstalten.
+    </p>
+
+    <div class="hero__actions">
+      <a class="btn" href="https://discord.gg/mhQSajSawK" rel="noopener">Discord beitreten&nbsp;&rarr;</a>
+      <span class="hero__meta">
+        jeden zweiten Dienstag, 17:00<br>
+        Appelstraße&nbsp;4, Hannover
+      </span>
+    </div>
+  </section>
+
+  <section id="ctf" class="block wrap" aria-labelledby="ctf-h">
+    <h2 id="ctf-h" class="block__label">Was ist CTF?</h2>
+    <div class="block__body">
+      <p>
+        Bei Capture the Flag geht es ums Hacken. Man wendet Methoden aus der
+        IT-Sicherheit offensiv an, und zwar gegen Systeme, die genau dafür
+        gebaut wurden. Hinter jeder gelösten Aufgabe steckt eine
+        <em>Flag</em>, ein String wie <code>LUHCTF{...}</code>.
+        Die reicht man ein und bekommt dafür Punkte.
+      </p>
+      <p>
+        Die meisten CTFs laufen online, oft übers Wochenende, im Jeopardy-Format:
+        eine Liste von Aufgaben, sortiert nach Kategorie.
+      </p>
+
+      <dl class="cats">
+        <div><dt>web</dt><dd>Lücken in Webanwendungen: Injections, XSS, kaputte Logins.</dd></div>
+        <div><dt>pwn</dt><dd>Programme zum Absturz bringen und die Kontrolle übernehmen.</dd></div>
+        <div><dt>rev</dt><dd>Binaries ohne Quellcode auseinandernehmen und verstehen.</dd></div>
+        <div><dt>crypto</dt><dd>Schwache oder falsch eingesetzte Kryptografie brechen.</dd></div>
+        <div><dt>forensics</dt><dd>Spuren in Dateien, Speicherabbildern und Mitschnitten finden.</dd></div>
+        <div><dt>misc</dt><dd>Alles andere: OSINT, Programmierrätsel, Seltsames.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="treffen" class="block wrap" aria-labelledby="treffen-h">
+    <h2 id="treffen-h" class="block__label">Wann &amp; Wo?</h2>
+    <div class="block__body">
+      <dl class="facts">
+        <div>
+          <dt>wann</dt>
+          <dd>Alle zwei Wochen dienstags, meist ab 17:00</dd>
+        </div>
+        <div>
+          <dt>wo</dt>
+          <dd>
+            Meist im Konferenzsaal<br>
+            Institut für Systems Engineering<br>
+            Appelstraße 4, 30167 Hannover<br>
+            <a href="https://www.openstreetmap.org/search?query=Appelstra%C3%9Fe%204%2C%2030167%20Hannover" rel="noopener">Karte&nbsp;&#8599;</a>
+          </dd>
+        </div>
+      </dl>
+      <p class="note">
+        Termine und Raumänderungen kündigen wir im
+        <a href="https://discord.gg/mhQSajSawK" rel="noopener">Discord</a> an.
+      </p>
+    </div>
+  </section>
+
+  <section id="support" class="block wrap" aria-labelledby="support-h">
+    <h2 id="support-h" class="block__label">Unterstützt von</h2>
+    <div class="block__body">
+      <!-- Logo: offizielle Datei als assets/cispa.svg ablegen und das <span> unten durch
+           <img src="assets/cispa.svg" alt="CISPA" height="40"> ersetzen. -->
+      <a class="sponsor" href="https://cispa.de" rel="noopener">
+        <span class="sponsor__name">CISPA</span>
+        <span class="sponsor__sub">Helmholtz-Zentrum für Informationssicherheit</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="kontakt" class="block wrap" aria-labelledby="kontakt-h">
+    <h2 id="kontakt-h" class="block__label">Kontakt</h2>
+    <div class="block__body">
+      <dl class="facts">
+        <div>
+          <dt>name</dt>
+          <dd>Julius Großerode</dd>
+        </div>
+        <div>
+          <dt>mail</dt>
+          <dd><a href="mailto:julius.sebastian.grosserode@stud.uni-hannover.de">julius.sebastian.grosserode<wbr>@stud.uni-hannover.de</a></dd>
+        </div>
+        <div>
+          <dt>chat</dt>
+          <dd><a href="https://discord.gg/mhQSajSawK" rel="noopener">discord.gg/mhQSajSawK</a></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <span>LUH CTF · Leibniz Universität Hannover</span>
+  <span class="foot__hint">es gibt hier eine flag.</span>
+</footer>
+
+<script>
+  console.log("%cLUH CTF", "font: 600 20px monospace");
+  console.log("Wer die Konsole aufmacht, passt zu uns: https://discord.gg/mhQSajSawK");
+</script>
+</body>
+</html>
